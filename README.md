@@ -1,1 +1,3 @@
-# MSW-cmty.github.io
+# MSW-cmty
+
+Landing page for MapleStory Worlds Community
